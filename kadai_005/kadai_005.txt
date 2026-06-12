@@ -1,0 +1,71 @@
+
+PS C:\Users\rina0\OneDrive\デスクトップ\test> mkdir git_challenge
+
+
+    ディレクトリ: C:\Users\rina0\OneDrive\デスクトップ\test
+
+
+Mode                 LastWriteTime         Length Name                                                                            
+----                 -------------         ------ ----                                                                            
+d-----        2026/06/12     12:31                git_challenge                                                                   
+
+
+PS C:\Users\rina0\OneDrive\デスクトップ\test> git inint
+git: 'inint' is not a git command. See 'git --help'.
+
+The most similar command is
+        init
+PS C:\Users\rina0\OneDrive\デスクトップ\test> cd git_challenge   
+PS C:\Users\rina0\OneDrive\デスクトップ\test\git_challenge> git init
+Initialized empty Git repository in C:/Users/rina0/OneDrive/デスクトップ/test/git_challenge/.git/
+PS C:\Users\rina0\OneDrive\デスクトップ\test\git_challenge> echo "Hello, world!"> hello_world.txt
+PS C:\Users\rina0\OneDrive\デスクトップ\test\git_challenge> git add hello_world.txt
+PS C:\Users\rina0\OneDrive\デスクトップ\test\git_challenge> git commit -m "hello_world.txtを追加"
+[main (root-commit) 39806a2] hello_world.txtを追加
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 hello_world.txt
+PS C:\Users\rina0\OneDrive\デスクトップ\test\git_challenge> echo "こんにちは、世界!">> hello_world.txt  
+PS C:\Users\rina0\OneDrive\デスクトップ\test\git_challenge> git add hello_world.txt
+PS C:\Users\rina0\OneDrive\デスクトップ\test\git_challenge> git commit -m "日本語訳を追記"
+[main b873b53] 日本語訳を追記
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+PS C:\Users\rina0\OneDrive\デスクトップ\test\git_challenge> git log --oneline
+b873b53 (HEAD -> main) 日本語訳を追記
+39806a2 hello_world.txtを追加
+PS C:\Users\rina0\OneDrive\デスクトップ\test\git_challenge> cd..
+PS C:\Users\rina0\OneDrive\デスクトップ\test> mkdir kadai_005
+
+
+    ディレクトリ: C:\Users\rina0\OneDrive\デスクトップ\test
+
+
+Mode                 LastWriteTime         Length Name                                                
+----                 -------------         ------ ----                                                
+d-----        2026/06/12     12:38                kadai_005                                           
+
+
+PS C:\Users\rina0\OneDrive\デスクトップ\test> cd kadai_005   
+PS C:\Users\rina0\OneDrive\デスクトップ\test\kadai_005> touch kadai_005.txt
+PS C:\Users\rina0\OneDrive\デスクトップ\test\kadai_005> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
